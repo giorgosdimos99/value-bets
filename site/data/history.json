@@ -2204,7 +2204,8 @@
    "odds": 1.64,
    "book": "Marathon Bet",
    "ev": 0.0356,
-   "result": null
+   "result": null,
+   "closing": 1.64
   },
   {
    "match_id": 560703,
@@ -18129,71 +18130,6 @@
   {
    "legs": [
     {
-     "match_id": 560719,
-     "comp": "PL",
-     "date": "2026-12-29T19:30:00Z",
-     "home": "Tottenham",
-     "away": "Brighton Hove",
-     "key": "1X2",
-     "side": "1",
-     "label": "1",
-     "group": "Τελικό αποτέλεσμα",
-     "p": 0.3795,
-     "fair": 2.64,
-     "est": 2.54,
-     "est_src": "m14",
-     "best": 2.66,
-     "book": "Marathon Bet",
-     "result": null
-    },
-    {
-     "match_id": 560716,
-     "comp": "PL",
-     "date": "2026-12-29T19:30:00Z",
-     "home": "Hull City",
-     "away": "Leeds United",
-     "key": "OU3.5",
-     "side": "Over",
-     "label": "Over 3.5",
-     "group": "Γκολ Over/Under",
-     "p": 0.2553,
-     "fair": 3.92,
-     "est": 3.69,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    },
-    {
-     "match_id": 560720,
-     "comp": "PL",
-     "date": "2026-12-29T20:15:00Z",
-     "home": "Everton",
-     "away": "Man City",
-     "key": "1X2",
-     "side": "2",
-     "label": "2",
-     "group": "Τελικό αποτέλεσμα",
-     "p": 0.5784,
-     "fair": 1.73,
-     "est": 1.65,
-     "est_src": "m14",
-     "best": 1.72,
-     "book": "Unibet (NL)",
-     "result": null
-    }
-   ],
-   "odds": 15.46,
-   "p": 0.056,
-   "ev": -0.1334,
-   "day": "2026-12-29",
-   "kind": "extreme",
-   "created": "2026-12-22T02:12:54.558782+00:00",
-   "result": null
-  },
-  {
-   "legs": [
-    {
      "match_id": "EL-181",
      "comp": "EL",
      "date": "2026-12-22T17:00:00.000Z",
@@ -18691,71 +18627,6 @@
   {
    "legs": [
     {
-     "match_id": 560715,
-     "comp": "PL",
-     "date": "2026-12-30T19:30:00Z",
-     "home": "Newcastle",
-     "away": "Nottingham",
-     "key": "1X2",
-     "side": "2",
-     "label": "2",
-     "group": "Τελικό αποτέλεσμα",
-     "p": 0.2846,
-     "fair": 3.51,
-     "est": 3.3,
-     "est_src": "m14",
-     "best": 3.45,
-     "book": "Unibet (NL)",
-     "result": null
-    },
-    {
-     "match_id": 560714,
-     "comp": "PL",
-     "date": "2026-12-30T20:15:00Z",
-     "home": "Aston Villa",
-     "away": "Liverpool",
-     "key": "HT_OU1.5",
-     "side": "Under",
-     "label": "Γηπεδούχος Under 1.5",
-     "group": "Γκολ γηπεδούχου",
-     "p": 0.4871,
-     "fair": 2.05,
-     "est": 1.95,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    },
-    {
-     "match_id": 560718,
-     "comp": "PL",
-     "date": "2026-12-30T20:15:00Z",
-     "home": "Ipswich Town",
-     "away": "Chelsea",
-     "key": "BTTS",
-     "side": "No",
-     "label": "N/G",
-     "group": "Γκολ-Γκολ",
-     "p": 0.406,
-     "fair": 2.46,
-     "est": 2.34,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    }
-   ],
-   "odds": 15.06,
-   "p": 0.0563,
-   "ev": -0.1525,
-   "day": "2026-12-30",
-   "kind": "extreme",
-   "created": "2026-12-22T17:37:40.194580+00:00",
-   "result": null
-  },
-  {
-   "legs": [
-    {
      "match_id": "NBA-401910169",
      "comp": "NBA",
      "date": "2026-12-23T00:00Z",
@@ -18840,71 +18711,6 @@
   {
    "legs": [
     {
-     "match_id": "NBA-401910176",
-     "comp": "NBA",
-     "date": "2026-12-24T00:30Z",
-     "home": "Brooklyn Nets",
-     "away": "San Antonio Spurs",
-     "key": "AH+9.5",
-     "side": "H",
-     "label": "1 (+9.5)",
-     "group": "Χάντικαπ",
-     "p": 0.4543,
-     "fair": 2.2,
-     "est": 2.11,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    },
-    {
-     "match_id": "NBA-401910179",
-     "comp": "NBA",
-     "date": "2026-12-24T00:30Z",
-     "home": "Philadelphia 76ers",
-     "away": "Houston Rockets",
-     "key": "AH+7.5",
-     "side": "A",
-     "label": "2 (-7.5)",
-     "group": "Χάντικαπ",
-     "p": 0.453,
-     "fair": 2.21,
-     "est": 2.11,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    },
-    {
-     "match_id": "NBA-401910175",
-     "comp": "NBA",
-     "date": "2026-12-24T00:30Z",
-     "home": "Boston Celtics",
-     "away": "Portland Trail Blazers",
-     "key": "ML",
-     "side": "A",
-     "label": "2",
-     "group": "Νικητής (με παράταση)",
-     "p": 0.2678,
-     "fair": 3.73,
-     "est": 3.49,
-     "est_src": "g",
-     "best": 4.24,
-     "book": "Draft Kings",
-     "result": null
-    }
-   ],
-   "odds": 15.54,
-   "p": 0.0551,
-   "ev": -0.1437,
-   "day": "2026-12-24",
-   "kind": "extreme",
-   "created": "2026-12-22T23:06:41.189614+00:00",
-   "result": null
-  },
-  {
-   "legs": [
-    {
      "match_id": "EL-189",
      "comp": "EL",
      "date": "2026-12-23T19:05:00.000Z",
@@ -18920,7 +18726,8 @@
      "est_src": "g",
      "best": null,
      "book": null,
-     "result": null
+     "result": 1,
+     "score": "103-94"
     },
     {
      "match_id": "EL-190",
@@ -18938,7 +18745,8 @@
      "est_src": "g",
      "best": null,
      "book": null,
-     "result": null
+     "result": 0,
+     "score": "103-94"
     },
     {
      "match_id": "SC2-2026-12-23-ross county",
@@ -18983,7 +18791,7 @@
    "day": "2026-12-23",
    "kind": "simple",
    "created": "2026-12-23T06:01:45.629910+00:00",
-   "result": null
+   "result": 0
   },
   {
    "legs": [
@@ -19022,7 +18830,8 @@
      "est_src": "g",
      "best": null,
      "book": null,
-     "result": null
+     "result": 1,
+     "score": "89-96"
     },
     {
      "match_id": "EL-186",
@@ -19040,7 +18849,8 @@
      "est_src": "g",
      "best": null,
      "book": null,
-     "result": null
+     "result": 1,
+     "score": "82-73"
     },
     {
      "match_id": "EL-190",
@@ -19058,7 +18868,8 @@
      "est_src": "m6",
      "best": 2.0,
      "book": "888sport",
-     "result": null
+     "result": 0,
+     "score": "103-94"
     }
    ],
    "odds": 15.13,
@@ -19067,7 +18878,7 @@
    "day": "2026-12-23",
    "kind": "extreme",
    "created": "2026-12-23T06:01:45.629910+00:00",
-   "result": null
+   "result": 0
   },
   {
    "legs": [
@@ -19155,71 +18966,6 @@
   {
    "legs": [
     {
-     "match_id": 560706,
-     "comp": "PL",
-     "date": "2026-12-27T14:00:00Z",
-     "home": "Coventry City",
-     "away": "Chelsea",
-     "key": "OU2.5",
-     "side": "Under",
-     "label": "Under 2.5",
-     "group": "Γκολ Over/Under",
-     "p": 0.3779,
-     "fair": 2.65,
-     "est": 2.51,
-     "est_src": "m2",
-     "best": 2.51,
-     "book": "Betsson",
-     "result": null
-    },
-    {
-     "match_id": 560703,
-     "comp": "PL",
-     "date": "2026-12-27T16:30:00Z",
-     "home": "Man United",
-     "away": "Nottingham",
-     "key": "AT_OU1.5",
-     "side": "Over",
-     "label": "Φιλοξενούμενος Over 1.5",
-     "group": "Γκολ φιλοξενούμενου",
-     "p": 0.3767,
-     "fair": 2.65,
-     "est": 2.49,
-     "est_src": "g",
-     "best": null,
-     "book": null,
-     "result": null
-    },
-    {
-     "match_id": 560704,
-     "comp": "PL",
-     "date": "2026-12-27T19:00:00Z",
-     "home": "Crystal Palace",
-     "away": "Arsenal",
-     "key": "OU3.5",
-     "side": "Over",
-     "label": "Over 3.5",
-     "group": "Γκολ Over/Under",
-     "p": 0.3796,
-     "fair": 2.63,
-     "est": 2.51,
-     "est_src": "m2",
-     "best": 2.51,
-     "book": "Marathon Bet",
-     "result": null
-    }
-   ],
-   "odds": 15.69,
-   "p": 0.054,
-   "ev": -0.1523,
-   "day": "2026-12-27",
-   "kind": "extreme",
-   "created": "2026-12-23T13:50:37.256113+00:00",
-   "result": null
-  },
-  {
-   "legs": [
-    {
      "match_id": "NBA-401910174",
      "comp": "NBA",
      "date": "2026-12-24T00:00Z",
@@ -19298,6 +19044,367 @@
    "day": "2026-12-24",
    "kind": "simple",
    "created": "2026-12-23T20:01:26.371191+00:00",
+   "result": null
+  },
+  {
+   "legs": [
+    {
+     "match_id": "NBA-401910177",
+     "comp": "NBA",
+     "date": "2026-12-24T00:30Z",
+     "home": "Miami Heat",
+     "away": "Chicago Bulls",
+     "key": "AT_OU111.5",
+     "side": "Over",
+     "label": "Φιλοξενούμενος Over 111.5",
+     "group": "Πόντοι φιλοξενούμενος",
+     "p": 0.6081,
+     "fair": 1.64,
+     "est": 1.62,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910181",
+     "comp": "NBA",
+     "date": "2026-12-24T01:00Z",
+     "home": "Milwaukee Bucks",
+     "away": "Minnesota Timberwolves",
+     "key": "OU220.5",
+     "side": "Over",
+     "label": "Over 220.5",
+     "group": "Σύνολο πόντων",
+     "p": 0.6451,
+     "fair": 1.55,
+     "est": 1.51,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910183",
+     "comp": "NBA",
+     "date": "2026-12-24T02:00Z",
+     "home": "Phoenix Suns",
+     "away": "Indiana Pacers",
+     "key": "OU218.5",
+     "side": "Over",
+     "label": "Over 218.5",
+     "group": "Σύνολο πόντων",
+     "p": 0.6474,
+     "fair": 1.54,
+     "est": 1.5,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910185",
+     "comp": "NBA",
+     "date": "2026-12-24T03:00Z",
+     "home": "Sacramento Kings",
+     "away": "Dallas Mavericks",
+     "key": "ML",
+     "side": "A",
+     "label": "2",
+     "group": "Νικητής (με παράταση)",
+     "p": 0.7016,
+     "fair": 1.43,
+     "est": 1.38,
+     "est_src": "g",
+     "best": 1.37,
+     "book": "Draft Kings",
+     "result": null
+    }
+   ],
+   "odds": 5.06,
+   "p": 0.1782,
+   "ev": -0.0978,
+   "day": "2026-12-24",
+   "kind": "simple",
+   "created": "2026-12-24T00:24:44.657762+00:00",
+   "result": null
+  },
+  {
+   "legs": [
+    {
+     "match_id": "NBA-401910178",
+     "comp": "NBA",
+     "date": "2026-12-24T00:30Z",
+     "home": "New York Knicks",
+     "away": "Utah Jazz",
+     "key": "AT_OU108.5",
+     "side": "Under",
+     "label": "Φιλοξενούμενος Under 108.5",
+     "group": "Πόντοι φιλοξενούμενος",
+     "p": 0.4922,
+     "fair": 2.03,
+     "est": 1.98,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910182",
+     "comp": "NBA",
+     "date": "2026-12-24T01:00Z",
+     "home": "New Orleans Pelicans",
+     "away": "Oklahoma City Thunder",
+     "key": "HT_OU111.5",
+     "side": "Under",
+     "label": "Γηπεδούχος Under 111.5",
+     "group": "Πόντοι γηπεδούχος",
+     "p": 0.4807,
+     "fair": 2.08,
+     "est": 1.98,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910184",
+     "comp": "NBA",
+     "date": "2026-12-24T03:00Z",
+     "home": "Los Angeles Lakers",
+     "away": "Denver Nuggets",
+     "key": "AT_OU114.5",
+     "side": "Under",
+     "label": "Φιλοξενούμενος Under 114.5",
+     "group": "Πόντοι φιλοξενούμενος",
+     "p": 0.4825,
+     "fair": 2.07,
+     "est": 1.98,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": "NBA-401910186",
+     "comp": "NBA",
+     "date": "2026-12-24T03:30Z",
+     "home": "LA Clippers",
+     "away": "Golden State Warriors",
+     "key": "HT_OU111.5",
+     "side": "Under",
+     "label": "Γηπεδούχος Under 111.5",
+     "group": "Πόντοι γηπεδούχος",
+     "p": 0.4837,
+     "fair": 2.07,
+     "est": 1.98,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    }
+   ],
+   "odds": 15.37,
+   "p": 0.0552,
+   "ev": -0.1513,
+   "day": "2026-12-24",
+   "kind": "extreme",
+   "created": "2026-12-24T00:24:44.657762+00:00",
+   "result": null
+  },
+  {
+   "legs": [
+    {
+     "match_id": 560706,
+     "comp": "PL",
+     "date": "2026-12-27T14:00:00Z",
+     "home": "Coventry City",
+     "away": "Chelsea",
+     "key": "OU2.5",
+     "side": "Under",
+     "label": "Under 2.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.3779,
+     "fair": 2.65,
+     "est": 2.51,
+     "est_src": "m2",
+     "best": 2.51,
+     "book": "Betsson",
+     "result": null
+    },
+    {
+     "match_id": 560703,
+     "comp": "PL",
+     "date": "2026-12-27T16:30:00Z",
+     "home": "Man United",
+     "away": "Nottingham",
+     "key": "1X2",
+     "side": "2",
+     "label": "2",
+     "group": "Τελικό αποτέλεσμα",
+     "p": 0.2982,
+     "fair": 3.35,
+     "est": 3.2,
+     "est_src": "m16",
+     "best": 3.4,
+     "book": "Unibet (NL)",
+     "result": null
+    },
+    {
+     "match_id": 560704,
+     "comp": "PL",
+     "date": "2026-12-27T19:00:00Z",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "key": "BTTS",
+     "side": "No",
+     "label": "N/G",
+     "group": "Γκολ-Γκολ",
+     "p": 0.4719,
+     "fair": 2.12,
+     "est": 2.02,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    }
+   ],
+   "odds": 16.22,
+   "p": 0.0532,
+   "ev": -0.1372,
+   "day": "2026-12-27",
+   "kind": "extreme",
+   "created": "2026-12-24T00:24:44.657762+00:00",
+   "result": null
+  },
+  {
+   "legs": [
+    {
+     "match_id": 560719,
+     "comp": "PL",
+     "date": "2026-12-29T19:30:00Z",
+     "home": "Tottenham",
+     "away": "Brighton Hove",
+     "key": "OU2.5",
+     "side": "Over",
+     "label": "Over 2.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.5641,
+     "fair": 1.77,
+     "est": 1.75,
+     "est_src": "m8",
+     "best": 1.79,
+     "book": "Marathon Bet",
+     "result": null
+    },
+    {
+     "match_id": 560716,
+     "comp": "PL",
+     "date": "2026-12-29T19:30:00Z",
+     "home": "Hull City",
+     "away": "Leeds United",
+     "key": "OU3.5",
+     "side": "Over",
+     "label": "Over 3.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.2662,
+     "fair": 3.76,
+     "est": 3.69,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": 560720,
+     "comp": "PL",
+     "date": "2026-12-29T20:15:00Z",
+     "home": "Everton",
+     "away": "Man City",
+     "key": "OU3.5",
+     "side": "Over",
+     "label": "Over 3.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.4064,
+     "fair": 2.46,
+     "est": 2.39,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    }
+   ],
+   "odds": 15.43,
+   "p": 0.061,
+   "ev": -0.0582,
+   "day": "2026-12-29",
+   "kind": "extreme",
+   "created": "2026-12-24T00:24:44.657762+00:00",
+   "result": null
+  },
+  {
+   "legs": [
+    {
+     "match_id": 560715,
+     "comp": "PL",
+     "date": "2026-12-30T19:30:00Z",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "key": "OU2.5",
+     "side": "Under",
+     "label": "Under 2.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.4749,
+     "fair": 2.11,
+     "est": 2.04,
+     "est_src": "m8",
+     "best": 2.05,
+     "book": "Tipico",
+     "result": null
+    },
+    {
+     "match_id": 560717,
+     "comp": "PL",
+     "date": "2026-12-30T19:30:00Z",
+     "home": "Man United",
+     "away": "Sunderland",
+     "key": "OU3.5",
+     "side": "Over",
+     "label": "Over 3.5",
+     "group": "Γκολ Over/Under",
+     "p": 0.3259,
+     "fair": 3.07,
+     "est": 2.86,
+     "est_src": "g",
+     "best": null,
+     "book": null,
+     "result": null
+    },
+    {
+     "match_id": 560714,
+     "comp": "PL",
+     "date": "2026-12-30T20:15:00Z",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "key": "1X2",
+     "side": "1",
+     "label": "1",
+     "group": "Τελικό αποτέλεσμα",
+     "p": 0.3679,
+     "fair": 2.72,
+     "est": 2.62,
+     "est_src": "m14",
+     "best": 2.7,
+     "book": "Unibet (SE)",
+     "result": null
+    }
+   ],
+   "odds": 15.29,
+   "p": 0.0569,
+   "ev": -0.1296,
+   "day": "2026-12-30",
+   "kind": "extreme",
+   "created": "2026-12-24T00:24:44.657762+00:00",
    "result": null
   }
  ],
@@ -53620,7 +53727,8 @@
    "group": "Χάντικαπ",
    "p": 0.6385,
    "est": 1.52,
-   "result": null
+   "result": 1,
+   "score": "89-96"
   },
   {
    "match_id": "EL-186",
@@ -53634,7 +53742,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6394,
    "est": 1.5,
-   "result": null
+   "result": 0,
+   "score": "82-73"
   },
   {
    "match_id": "EL-189",
@@ -53648,7 +53757,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6421,
    "est": 1.5,
-   "result": null
+   "result": 1,
+   "score": "103-94"
   },
   {
    "match_id": "EL-190",
@@ -53662,7 +53772,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6353,
    "est": 1.5,
-   "result": null
+   "result": 1,
+   "score": "103-94"
   },
   {
    "match_id": "EC-167",
@@ -53721,7 +53832,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6444,
    "est": 1.49,
-   "result": null
+   "result": 0,
+   "score": "77-81"
   },
   {
    "match_id": "EC-168",
@@ -53735,7 +53847,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6556,
    "est": 1.46,
-   "result": null
+   "result": 1,
+   "score": "86-79"
   },
   {
    "match_id": "EC-163",
@@ -53749,7 +53862,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6504,
    "est": 1.47,
-   "result": null
+   "result": 0,
+   "score": "83-60"
   },
   {
    "match_id": "EC-166",
@@ -53763,7 +53877,8 @@
    "group": "Νικητής (με παράταση)",
    "p": 0.6786,
    "est": 1.41,
-   "result": null
+   "result": 1,
+   "score": "81-79"
   },
   {
    "match_id": "EC-165",
@@ -53777,7 +53892,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6518,
    "est": 1.47,
-   "result": null
+   "result": 0,
+   "score": "89-76"
   },
   {
    "match_id": "GBL-03F94621",
@@ -54177,7 +54293,7 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6737,
+   "p": 0.677,
    "est": 1.43,
    "result": null
   },
@@ -54191,7 +54307,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6696,
+   "p": 0.6651,
    "est": 1.4,
    "result": null
   },
@@ -54205,7 +54321,7 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6865,
+   "p": 0.6834,
    "est": 1.41,
    "result": null
   },
@@ -54219,7 +54335,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6527,
+   "p": 0.6574,
    "est": 1.49,
    "result": null
   },
@@ -54233,7 +54349,7 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 2.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6821,
+   "p": 0.6767,
    "est": 1.41,
    "result": null
   },
@@ -54665,7 +54781,8 @@
    "group": "Νικητής (με παράταση)",
    "p": 0.6791,
    "est": 1.41,
-   "result": null
+   "result": 0,
+   "score": "68-73"
   },
   {
    "match_id": "BCL-136294",
@@ -54679,7 +54796,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6636,
    "est": 1.44,
-   "result": null
+   "result": 1,
+   "score": "100-91"
   },
   {
    "match_id": "BCL-136281",
@@ -54693,7 +54811,8 @@
    "group": "Σύνολο πόντων",
    "p": 0.6583,
    "est": 1.45,
-   "result": null
+   "result": 1,
+   "score": "89-88"
   },
   {
    "match_id": "BCL-136282",
@@ -54707,7 +54826,8 @@
    "group": "Νικητής (με παράταση)",
    "p": 0.6606,
    "est": 1.45,
-   "result": null
+   "result": 1,
+   "score": "93-105"
   },
   {
    "match_id": 560706,
@@ -54733,7 +54853,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.654,
+   "p": 0.6651,
    "est": 1.44,
    "result": null
   },
@@ -55390,7 +55510,7 @@
    "side": "H",
    "label": "1 (+1.5)",
    "group": "Ασιατικό χάντικαπ",
-   "p": 0.6828,
+   "p": 0.6772,
    "est": 1.4,
    "result": null
   },
@@ -55404,7 +55524,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6853,
+   "p": 0.6584,
    "est": 1.41,
    "result": null
   },
@@ -55414,11 +55534,11 @@
    "date": "2026-12-29T20:15:00Z",
    "home": "Everton",
    "away": "Man City",
-   "key": "AT_OU2.5",
-   "side": "Under",
-   "label": "Φιλοξενούμενος Under 2.5",
-   "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6713,
+   "key": "HT_OU0.5",
+   "side": "Over",
+   "label": "Γηπεδούχος Over 0.5",
+   "group": "Γκολ γηπεδούχου",
+   "p": 0.6865,
    "est": 1.43,
    "result": null
   },
@@ -55582,7 +55702,7 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6714,
+   "p": 0.6691,
    "est": 1.43,
    "result": null
   },
@@ -55592,12 +55712,12 @@
    "date": "2026-12-26T12:30:00Z",
    "home": "Sheffield United",
    "away": "Middlesbrough",
-   "key": "HT_OU1.5",
-   "side": "Under",
-   "label": "Γηπεδούχος Under 1.5",
+   "key": "HT_OU0.5",
+   "side": "Over",
+   "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6735,
-   "est": 1.42,
+   "p": 0.6834,
+   "est": 1.4,
    "result": null
   },
   {
@@ -55722,8 +55842,8 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6054,
-   "est": 1.58,
+   "p": 0.6015,
+   "est": 1.59,
    "result": null
   },
   {
@@ -55750,8 +55870,8 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 2.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6767,
-   "est": 1.41,
+   "p": 0.674,
+   "est": 1.42,
    "result": null
   },
   {
@@ -55792,7 +55912,7 @@
    "side": "1X",
    "label": "1X",
    "group": "Διπλή ευκαιρία",
-   "p": 0.6605,
+   "p": 0.6606,
    "est": 1.42,
    "result": null
   },
@@ -55806,7 +55926,7 @@
    "side": "1",
    "label": "1",
    "group": "Τελικό αποτέλεσμα",
-   "p": 0.6549,
+   "p": 0.655,
    "est": 1.47,
    "result": null
   },
@@ -55834,7 +55954,7 @@
    "side": "1X",
    "label": "1X",
    "group": "Διπλή ευκαιρία",
-   "p": 0.667,
+   "p": 0.6671,
    "est": 1.41,
    "result": null
   },
@@ -55848,7 +55968,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.68,
+   "p": 0.6798,
    "est": 1.41,
    "result": null
   },
@@ -55876,7 +55996,7 @@
    "side": "1",
    "label": "1",
    "group": "Τελικό αποτέλεσμα",
-   "p": 0.6715,
+   "p": 0.6701,
    "est": 1.46,
    "result": null
   },
@@ -55890,8 +56010,8 @@
    "side": "Over",
    "label": "Over 1.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6724,
-   "est": 1.42,
+   "p": 0.6677,
+   "est": 1.43,
    "result": null
   },
   {
@@ -55904,8 +56024,8 @@
    "side": "Over",
    "label": "Over 2.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6304,
-   "est": 1.52,
+   "p": 0.6325,
+   "est": 1.51,
    "result": null
   },
   {
@@ -55932,8 +56052,8 @@
    "side": "Over",
    "label": "Over 1.5",
    "group": "Γκολ Over/Under",
-   "p": 0.679,
-   "est": 1.41,
+   "p": 0.6744,
+   "est": 1.42,
    "result": null
   },
   {
@@ -55946,8 +56066,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.659,
-   "est": 1.45,
+   "p": 0.6626,
+   "est": 1.44,
    "result": null
   },
   {
@@ -55956,12 +56076,12 @@
    "date": "2026-12-26T15:00:00Z",
    "home": "Leicester City",
    "away": "Wimbledon",
-   "key": "AH-1.5",
-   "side": "A",
-   "label": "2 (+1.5)",
-   "group": "Ασιατικό χάντικαπ",
-   "p": 0.6316,
-   "est": 1.52,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6853,
+   "est": 1.4,
    "result": null
   },
   {
@@ -55974,8 +56094,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6771,
-   "est": 1.41,
+   "p": 0.6735,
+   "est": 1.42,
    "result": null
   },
   {
@@ -55998,12 +56118,12 @@
    "date": "2026-12-26T15:00:00Z",
    "home": "Peterborough United",
    "away": "Wycombe Wanderers",
-   "key": "OU3.5",
-   "side": "Under",
-   "label": "Under 3.5",
-   "group": "Γκολ Over/Under",
-   "p": 0.6383,
-   "est": 1.5,
+   "key": "DC",
+   "side": "X2",
+   "label": "X2",
+   "group": "Διπλή ευκαιρία",
+   "p": 0.6378,
+   "est": 1.46,
    "result": null
   },
   {
@@ -56044,8 +56164,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6446,
-   "est": 1.48,
+   "p": 0.6411,
+   "est": 1.49,
    "result": null
   },
   {
@@ -56058,7 +56178,7 @@
    "side": "A",
    "label": "2 (+1.5)",
    "group": "Ασιατικό χάντικαπ",
-   "p": 0.6632,
+   "p": 0.665,
    "est": 1.44,
    "result": null
   },
@@ -56072,8 +56192,8 @@
    "side": "X2",
    "label": "X2",
    "group": "Διπλή ευκαιρία",
-   "p": 0.6412,
-   "est": 1.45,
+   "p": 0.6406,
+   "est": 1.46,
    "result": null
   },
   {
@@ -56086,8 +56206,8 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.654,
-   "est": 1.46,
+   "p": 0.6495,
+   "est": 1.47,
    "result": null
   },
   {
@@ -56100,8 +56220,8 @@
    "side": "A",
    "label": "2 (+1.5)",
    "group": "Ασιατικό χάντικαπ",
-   "p": 0.6484,
-   "est": 1.48,
+   "p": 0.6491,
+   "est": 1.47,
    "result": null
   },
   {
@@ -56114,7 +56234,7 @@
    "side": "1X",
    "label": "1X",
    "group": "Διπλή ευκαιρία",
-   "p": 0.6509,
+   "p": 0.6483,
    "est": 1.44,
    "result": null
   },
@@ -56128,8 +56248,8 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6853,
-   "est": 1.4,
+   "p": 0.6808,
+   "est": 1.41,
    "result": null
   },
   {
@@ -56142,8 +56262,8 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.659,
-   "est": 1.45,
+   "p": 0.6554,
+   "est": 1.46,
    "result": null
   },
   {
@@ -56170,8 +56290,8 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6411,
-   "est": 1.49,
+   "p": 0.6446,
+   "est": 1.48,
    "result": null
   },
   {
@@ -56184,8 +56304,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6233,
-   "est": 1.54,
+   "p": 0.6268,
+   "est": 1.53,
    "result": null
   },
   {
@@ -56222,12 +56342,12 @@
    "date": "2026-12-29T17:45:00.000Z",
    "home": "Fenerbahce",
    "away": "Panathinaikos",
-   "key": "ML",
-   "side": "H",
-   "label": "1",
-   "group": "Νικητής (με παράταση)",
-   "p": 0.6417,
-   "est": 1.49,
+   "key": "OU152.5",
+   "side": "Over",
+   "label": "Over 152.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.6472,
+   "est": 1.48,
    "result": null
   },
   {
@@ -56240,8 +56360,8 @@
    "side": "Over",
    "label": "Over 148.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6424,
-   "est": 1.49,
+   "p": 0.6457,
+   "est": 1.48,
    "result": null
   },
   {
@@ -56254,8 +56374,8 @@
    "side": "H",
    "label": "1 (-2.5)",
    "group": "Χάντικαπ",
-   "p": 0.6376,
-   "est": 1.5,
+   "p": 0.6429,
+   "est": 1.49,
    "result": null
   },
   {
@@ -56292,11 +56412,11 @@
    "date": "2026-12-29T19:00:00.000Z",
    "home": "Hapoel",
    "away": "Maccabi",
-   "key": "OU173.5",
-   "side": "Over",
-   "label": "Over 173.5",
-   "group": "Σύνολο πόντων",
-   "p": 0.639,
+   "key": "AH-13.5",
+   "side": "A",
+   "label": "2 (+13.5)",
+   "group": "Χάντικαπ",
+   "p": 0.6388,
    "est": 1.5,
    "result": null
   },
@@ -56310,8 +56430,8 @@
    "side": "A",
    "label": "2",
    "group": "Νικητής (με παράταση)",
-   "p": 0.6528,
-   "est": 1.47,
+   "p": 0.6586,
+   "est": 1.45,
    "result": null
   },
   {
@@ -56320,11 +56440,11 @@
    "date": "2026-12-29T19:45:00.000Z",
    "home": "Partizan",
    "away": "Zalgiris",
-   "key": "AH-5.5",
-   "side": "A",
-   "label": "2 (+5.5)",
-   "group": "Χάντικαπ",
-   "p": 0.6353,
+   "key": "OU159.5",
+   "side": "Over",
+   "label": "Over 159.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.635,
    "est": 1.51,
    "result": null
   },
@@ -56338,8 +56458,8 @@
    "side": "H",
    "label": "1 (-1.5)",
    "group": "Χάντικαπ",
-   "p": 0.661,
-   "est": 1.45,
+   "p": 0.6625,
+   "est": 1.44,
    "result": null
   },
   {
@@ -56348,12 +56468,12 @@
    "date": "2026-12-29T18:30:00.000Z",
    "home": "PAOK",
    "away": "Bahcesehir",
-   "key": "OU163.5",
+   "key": "OU162.5",
    "side": "Over",
-   "label": "Over 163.5",
+   "label": "Over 162.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6381,
-   "est": 1.5,
+   "p": 0.6358,
+   "est": 1.51,
    "result": null
   },
   {
@@ -56366,7 +56486,7 @@
    "side": "Over",
    "label": "Over 160.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6428,
+   "p": 0.6436,
    "est": 1.49,
    "result": null
   },
@@ -56376,12 +56496,12 @@
    "date": "2026-12-29T19:00:00.000Z",
    "home": "Reyer Venice",
    "away": "La Laguna Tenerife",
-   "key": "OU166.5",
+   "key": "OU164.5",
    "side": "Over",
-   "label": "Over 166.5",
+   "label": "Over 164.5",
    "group": "Σύνολο πόντων",
-   "p": 0.637,
-   "est": 1.5,
+   "p": 0.6529,
+   "est": 1.47,
    "result": null
   },
   {
@@ -56394,8 +56514,8 @@
    "side": "Over",
    "label": "Over 166.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6443,
-   "est": 1.49,
+   "p": 0.6492,
+   "est": 1.47,
    "result": null
   },
   {
@@ -56404,12 +56524,12 @@
    "date": "2026-12-29T19:30:00.000Z",
    "home": "Maxima Roma",
    "away": "Siauliai ",
-   "key": "OU173.5",
-   "side": "Under",
-   "label": "Under 173.5",
+   "key": "OU160.5",
+   "side": "Over",
+   "label": "Over 160.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6362,
-   "est": 1.5,
+   "p": 0.6545,
+   "est": 1.46,
    "result": null
   },
   {
@@ -56418,12 +56538,12 @@
    "date": "2026-12-29T19:30:00.000Z",
    "home": "Manresa",
    "away": "Balkan",
-   "key": "OU148.5",
-   "side": "Over",
-   "label": "Over 148.5",
+   "key": "OU161.5",
+   "side": "Under",
+   "label": "Under 161.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6494,
-   "est": 1.47,
+   "p": 0.6377,
+   "est": 1.5,
    "result": null
   },
   {
@@ -56478,7 +56598,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6495,
+   "p": 0.6741,
    "est": 1.41,
    "result": null
   },
@@ -56579,7 +56699,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6836,
+   "p": 0.6835,
    "est": 1.4,
    "result": null
   },
@@ -56593,7 +56713,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.672,
+   "p": 0.6721,
    "est": 1.42,
    "result": null
   },
@@ -56635,7 +56755,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6472,
+   "p": 0.647,
    "est": 1.48,
    "result": null
   },
@@ -56677,7 +56797,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6498,
+   "p": 0.6499,
    "est": 1.47,
    "result": null
   },
@@ -56705,7 +56825,7 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6483,
+   "p": 0.6482,
    "est": 1.48,
    "result": null
   },
@@ -56761,7 +56881,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6773,
+   "p": 0.6774,
    "est": 1.41,
    "result": null
   },
@@ -56775,7 +56895,7 @@
    "side": "Over",
    "label": "Over 164.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6509,
+   "p": 0.6511,
    "est": 1.47,
    "result": null
   },
@@ -56785,12 +56905,12 @@
    "date": "2026-12-30T17:00:00.000Z",
    "home": "Cluj",
    "away": "Skyliners",
-   "key": "OU182.5",
+   "key": "OU181.5",
    "side": "Over",
-   "label": "Over 182.5",
+   "label": "Over 181.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6419,
-   "est": 1.49,
+   "p": 0.6374,
+   "est": 1.5,
    "result": null
   },
   {
@@ -56803,8 +56923,8 @@
    "side": "Over",
    "label": "Over 153.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6522,
-   "est": 1.47,
+   "p": 0.6556,
+   "est": 1.46,
    "result": null
   },
   {
@@ -56925,12 +57045,12 @@
    "date": "2026-12-30T17:30:00.000Z",
    "home": "Efes",
    "away": "Barca",
-   "key": "OU160.5",
+   "key": "OU161.5",
    "side": "Over",
-   "label": "Over 160.5",
+   "label": "Over 161.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6402,
-   "est": 1.49,
+   "p": 0.6374,
+   "est": 1.5,
    "result": null
   },
   {
@@ -56943,8 +57063,8 @@
    "side": "H",
    "label": "1",
    "group": "Νικητής (με παράταση)",
-   "p": 0.6479,
-   "est": 1.48,
+   "p": 0.6495,
+   "est": 1.47,
    "result": null
   },
   {
@@ -56957,7 +57077,7 @@
    "side": "A",
    "label": "2 (-8.5)",
    "group": "Χάντικαπ",
-   "p": 0.6365,
+   "p": 0.6361,
    "est": 1.5,
    "result": null
   },
@@ -56967,12 +57087,12 @@
    "date": "2026-12-30T19:30:00.000Z",
    "home": "Virtus",
    "away": "Milan",
-   "key": "OU165.5",
-   "side": "Over",
-   "label": "Over 165.5",
-   "group": "Σύνολο πόντων",
-   "p": 0.649,
-   "est": 1.47,
+   "key": "AH-6.5",
+   "side": "A",
+   "label": "2 (+6.5)",
+   "group": "Χάντικαπ",
+   "p": 0.6406,
+   "est": 1.49,
    "result": null
   },
   {
@@ -56985,7 +57105,7 @@
    "side": "Over",
    "label": "Over 171.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6408,
+   "p": 0.6426,
    "est": 1.49,
    "result": null
   },
@@ -56995,12 +57115,12 @@
    "date": "2026-12-30T17:30:00.000Z",
    "home": "Cedevita Olimpija",
    "away": "Aris",
-   "key": "OU154.5",
+   "key": "OU153.5",
    "side": "Over",
-   "label": "Over 154.5",
+   "label": "Over 153.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6374,
-   "est": 1.5,
+   "p": 0.6462,
+   "est": 1.48,
    "result": null
   },
   {
@@ -57013,8 +57133,8 @@
    "side": "H",
    "label": "1",
    "group": "Νικητής (με παράταση)",
-   "p": 0.68,
-   "est": 1.41,
+   "p": 0.6826,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57027,8 +57147,8 @@
    "side": "Over",
    "label": "Over 163.5",
    "group": "Σύνολο πόντων",
-   "p": 0.642,
-   "est": 1.49,
+   "p": 0.6476,
+   "est": 1.48,
    "result": null
   },
   {
@@ -57041,7 +57161,7 @@
    "side": "Under",
    "label": "Under 183.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6376,
+   "p": 0.6391,
    "est": 1.5,
    "result": null
   },
@@ -57051,12 +57171,12 @@
    "date": "2026-12-30T19:00:00.000Z",
    "home": "Jerusalem",
    "away": "Le Mans Sarthe",
-   "key": "OU160.5",
+   "key": "OU159.5",
    "side": "Over",
-   "label": "Over 160.5",
+   "label": "Over 159.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6389,
-   "est": 1.5,
+   "p": 0.641,
+   "est": 1.49,
    "result": null
   },
   {
@@ -57107,11 +57227,11 @@
    "date": "2026-12-24T00:30Z",
    "home": "Boston Celtics",
    "away": "Portland Trail Blazers",
-   "key": "OU209.5",
+   "key": "OU210.5",
    "side": "Over",
-   "label": "Over 209.5",
+   "label": "Over 210.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6402,
+   "p": 0.6372,
    "est": 1.51,
    "result": null
   },
@@ -57121,11 +57241,11 @@
    "date": "2026-12-24T00:30Z",
    "home": "Brooklyn Nets",
    "away": "San Antonio Spurs",
-   "key": "OU209.5",
+   "key": "OU210.5",
    "side": "Over",
-   "label": "Over 209.5",
+   "label": "Over 210.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6461,
+   "p": 0.643,
    "est": 1.51,
    "result": null
   },
@@ -57139,7 +57259,7 @@
    "side": "Over",
    "label": "Over 230.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6478,
+   "p": 0.6477,
    "est": 1.51,
    "result": null
   },
@@ -57149,12 +57269,12 @@
    "date": "2026-12-24T00:30Z",
    "home": "New York Knicks",
    "away": "Utah Jazz",
-   "key": "ML",
-   "side": "H",
-   "label": "1",
-   "group": "Νικητής (με παράταση)",
-   "p": 0.6718,
-   "est": 1.43,
+   "key": "OU232.5",
+   "side": "Under",
+   "label": "Under 232.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.643,
+   "est": 1.55,
    "result": null
   },
   {
@@ -57167,8 +57287,8 @@
    "side": "A",
    "label": "2",
    "group": "Νικητής (με παράταση)",
-   "p": 0.6513,
-   "est": 1.48,
+   "p": 0.6723,
+   "est": 1.43,
    "result": null
   },
   {
@@ -57191,11 +57311,11 @@
    "date": "2026-12-24T01:00Z",
    "home": "Milwaukee Bucks",
    "away": "Minnesota Timberwolves",
-   "key": "OU221.5",
+   "key": "OU220.5",
    "side": "Over",
-   "label": "Over 221.5",
+   "label": "Over 220.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6421,
+   "p": 0.6451,
    "est": 1.51,
    "result": null
   },
@@ -57209,7 +57329,7 @@
    "side": "Over",
    "label": "Over 220.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6388,
+   "p": 0.6389,
    "est": 1.5,
    "result": null
   },
@@ -57223,7 +57343,7 @@
    "side": "Over",
    "label": "Over 218.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6473,
+   "p": 0.6474,
    "est": 1.5,
    "result": null
   },
@@ -57233,12 +57353,12 @@
    "date": "2026-12-24T03:00Z",
    "home": "Los Angeles Lakers",
    "away": "Denver Nuggets",
-   "key": "OU240.5",
-   "side": "Under",
-   "label": "Under 240.5",
+   "key": "OU227.5",
+   "side": "Over",
+   "label": "Over 227.5",
    "group": "Σύνολο πόντων",
-   "p": 0.629,
-   "est": 1.55,
+   "p": 0.6282,
+   "est": 1.5,
    "result": null
   },
   {
@@ -57247,11 +57367,11 @@
    "date": "2026-12-24T03:00Z",
    "home": "Sacramento Kings",
    "away": "Dallas Mavericks",
-   "key": "OU221.5",
+   "key": "OU220.5",
    "side": "Over",
-   "label": "Over 221.5",
+   "label": "Over 220.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6356,
+   "p": 0.6386,
    "est": 1.51,
    "result": null
   },
@@ -57261,11 +57381,11 @@
    "date": "2026-12-24T03:30Z",
    "home": "LA Clippers",
    "away": "Golden State Warriors",
-   "key": "OU235.5",
+   "key": "OU234.5",
    "side": "Under",
-   "label": "Under 235.5",
+   "label": "Under 234.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6337,
+   "p": 0.6306,
    "est": 1.55,
    "result": null
   },
@@ -57279,7 +57399,7 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.665,
+   "p": 0.6647,
    "est": 1.44,
    "result": null
   },
@@ -57293,7 +57413,7 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6647,
+   "p": 0.6649,
    "est": 1.44,
    "result": null
   },
@@ -57321,8 +57441,8 @@
    "side": "1",
    "label": "1",
    "group": "Τελικό αποτέλεσμα",
-   "p": 0.6987,
-   "est": 1.4,
+   "p": 0.6981,
+   "est": 1.41,
    "result": null
   },
   {
@@ -57429,12 +57549,12 @@
    "date": "2026-12-29T18:00:00Z",
    "home": "Wrexham AFC",
    "away": "Blackburn Rovers",
-   "key": "OU1.5",
+   "key": "AT_OU0.5",
    "side": "Over",
-   "label": "Over 1.5",
-   "group": "Γκολ Over/Under",
-   "p": 0.6813,
-   "est": 1.4,
+   "label": "Φιλοξενούμενος Over 0.5",
+   "group": "Γκολ φιλοξενούμενου",
+   "p": 0.6094,
+   "est": 1.57,
    "result": null
   },
   {
@@ -57461,8 +57581,8 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6731,
-   "est": 1.42,
+   "p": 0.6834,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57471,12 +57591,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Burnley",
    "away": "Lincoln City",
-   "key": "OU3.5",
-   "side": "Under",
-   "label": "Under 3.5",
-   "group": "Γκολ Over/Under",
-   "p": 0.6338,
-   "est": 1.51,
+   "key": "BTTS",
+   "side": "Yes",
+   "label": "G/G",
+   "group": "Γκολ-Γκολ",
+   "p": 0.6267,
+   "est": 1.53,
    "result": null
   },
   {
@@ -57485,12 +57605,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Norwich City",
    "away": "Charlton Athletic",
-   "key": "AH-1.5",
-   "side": "A",
-   "label": "2 (+1.5)",
-   "group": "Ασιατικό χάντικαπ",
-   "p": 0.6726,
-   "est": 1.42,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6652,
+   "est": 1.44,
    "result": null
   },
   {
@@ -57499,12 +57619,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Derby County",
    "away": "Sheffield United",
-   "key": "HT_OU0.5",
-   "side": "Over",
-   "label": "Γηπεδούχος Over 0.5",
+   "key": "HT_OU1.5",
+   "side": "Under",
+   "label": "Γηπεδούχος Under 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.664,
-   "est": 1.44,
+   "p": 0.6844,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57513,12 +57633,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Millwall",
    "away": "Portsmouth",
-   "key": "OU1.5",
+   "key": "AT_OU0.5",
    "side": "Over",
-   "label": "Over 1.5",
-   "group": "Γκολ Over/Under",
-   "p": 0.6859,
-   "est": 1.4,
+   "label": "Φιλοξενούμενος Over 0.5",
+   "group": "Γκολ φιλοξενούμενου",
+   "p": 0.6394,
+   "est": 1.5,
    "result": null
   },
   {
@@ -57531,7 +57651,7 @@
    "side": "1",
    "label": "1",
    "group": "Τελικό αποτέλεσμα",
-   "p": 0.6708,
+   "p": 0.6723,
    "est": 1.46,
    "result": null
   },
@@ -57545,8 +57665,8 @@
    "side": "A",
    "label": "2 (+2.5)",
    "group": "Ασιατικό χάντικαπ",
-   "p": 0.6792,
-   "est": 1.41,
+   "p": 0.6676,
+   "est": 1.43,
    "result": null
   },
   {
@@ -57559,8 +57679,8 @@
    "side": "Over",
    "label": "Γηπεδούχος Over 0.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6327,
-   "est": 1.51,
+   "p": 0.643,
+   "est": 1.49,
    "result": null
   },
   {
@@ -57569,12 +57689,12 @@
    "date": "2026-12-29T20:00:00Z",
    "home": "Birmingham City",
    "away": "Cardiff City",
-   "key": "OU4.5",
-   "side": "Under",
-   "label": "Under 4.5",
-   "group": "Γκολ Over/Under",
-   "p": 0.6503,
-   "est": 1.47,
+   "key": "HT_OU1.5",
+   "side": "Over",
+   "label": "Γηπεδούχος Over 1.5",
+   "group": "Γκολ γηπεδούχου",
+   "p": 0.6668,
+   "est": 1.44,
    "result": null
   },
   {
@@ -57587,8 +57707,8 @@
    "side": "Yes",
    "label": "G/G",
    "group": "Γκολ-Γκολ",
-   "p": 0.6564,
-   "est": 1.46,
+   "p": 0.6738,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57601,7 +57721,7 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 1.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6627,
+   "p": 0.6628,
    "est": 1.44,
    "result": null
   },
@@ -57615,7 +57735,7 @@
    "side": "Under",
    "label": "Γηπεδούχος Under 2.5",
    "group": "Γκολ γηπεδούχου",
-   "p": 0.6775,
+   "p": 0.6777,
    "est": 1.41,
    "result": null
   },
@@ -57629,8 +57749,8 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6843,
-   "est": 1.4,
+   "p": 0.6562,
+   "est": 1.46,
    "result": null
   },
   {
@@ -57643,8 +57763,8 @@
    "side": "Over",
    "label": "Over 1.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6491,
-   "est": 1.47,
+   "p": 0.6628,
+   "est": 1.44,
    "result": null
   },
   {
@@ -57653,12 +57773,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Bromley FC",
    "away": "Oxford United",
-   "key": "AH+1.5",
-   "side": "H",
-   "label": "1 (+1.5)",
-   "group": "Ασιατικό χάντικαπ",
-   "p": 0.6617,
-   "est": 1.45,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6629,
+   "est": 1.44,
    "result": null
   },
   {
@@ -57671,8 +57791,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6771,
-   "est": 1.41,
+   "p": 0.6626,
+   "est": 1.44,
    "result": null
   },
   {
@@ -57685,8 +57805,8 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6584,
-   "est": 1.45,
+   "p": 0.6428,
+   "est": 1.49,
    "result": null
   },
   {
@@ -57695,12 +57815,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Leyton Orient",
    "away": "Leicester City",
-   "key": "HT_OU1.5",
+   "key": "OU3.5",
    "side": "Under",
-   "label": "Γηπεδούχος Under 1.5",
-   "group": "Γκολ γηπεδούχου",
-   "p": 0.6375,
-   "est": 1.5,
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6853,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57709,12 +57829,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Wimbledon",
    "away": "Luton",
-   "key": "AH+1.5",
-   "side": "H",
-   "label": "1 (+1.5)",
-   "group": "Ασιατικό χάντικαπ",
-   "p": 0.6711,
-   "est": 1.43,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.683,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57723,12 +57843,12 @@
    "date": "2026-12-29T19:45:00Z",
    "home": "Sheffield Wednesday",
    "away": "Mansfield Town",
-   "key": "DC",
-   "side": "1X",
-   "label": "1X",
-   "group": "Διπλή ευκαιρία",
-   "p": 0.6521,
-   "est": 1.43,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.683,
+   "est": 1.4,
    "result": null
   },
   {
@@ -57741,8 +57861,8 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6696,
-   "est": 1.43,
+   "p": 0.6383,
+   "est": 1.5,
    "result": null
   },
   {
@@ -57755,8 +57875,8 @@
    "side": "Over",
    "label": "Over 1.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6581,
-   "est": 1.45,
+   "p": 0.6723,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57769,8 +57889,8 @@
    "side": "Under",
    "label": "Φιλοξενούμενος Under 1.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6835,
-   "est": 1.4,
+   "p": 0.6735,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57779,12 +57899,12 @@
    "date": "2026-12-29T20:00:00Z",
    "home": "Reading",
    "away": "Peterborough United",
-   "key": "HT_OU2.5",
-   "side": "Under",
-   "label": "Γηπεδούχος Under 2.5",
-   "group": "Γκολ γηπεδούχου",
-   "p": 0.6632,
-   "est": 1.44,
+   "key": "AT_OU0.5",
+   "side": "Over",
+   "label": "Φιλοξενούμενος Over 0.5",
+   "group": "Γκολ φιλοξενούμενου",
+   "p": 0.6671,
+   "est": 1.43,
    "result": null
   },
   {
@@ -57797,7 +57917,7 @@
    "side": "H",
    "label": "1",
    "group": "Νικητής (με παράταση)",
-   "p": 0.6754,
+   "p": 0.6753,
    "est": 1.43,
    "result": null
   },
@@ -57821,12 +57941,12 @@
    "date": "2027-01-02T12:30:00Z",
    "home": "Brighton Hove",
    "away": "Man United",
-   "key": "AT_OU1.5",
+   "key": "OU4.5",
    "side": "Under",
-   "label": "Φιλοξενούμενος Under 1.5",
-   "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6699,
-   "est": 1.43,
+   "label": "Under 4.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6718,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57835,12 +57955,12 @@
    "date": "2027-01-02T15:00:00Z",
    "home": "Brentford",
    "away": "Crystal Palace",
-   "key": "AT_OU1.5",
-   "side": "Under",
-   "label": "Φιλοξενούμενος Under 1.5",
-   "group": "Γκολ φιλοξενούμενου",
-   "p": 0.659,
-   "est": 1.45,
+   "key": "BTTS",
+   "side": "Yes",
+   "label": "G/G",
+   "group": "Γκολ-Γκολ",
+   "p": 0.6693,
+   "est": 1.43,
    "result": null
   },
   {
@@ -57849,12 +57969,12 @@
    "date": "2027-01-02T15:00:00Z",
    "home": "Arsenal",
    "away": "Ipswich Town",
-   "key": "AH-2.5",
-   "side": "A",
-   "label": "2 (+2.5)",
-   "group": "Ασιατικό χάντικαπ",
-   "p": 0.6697,
-   "est": 1.43,
+   "key": "OU2.5",
+   "side": "Over",
+   "label": "Over 2.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6865,
+   "est": 1.41,
    "result": null
   },
   {
@@ -57867,7 +57987,7 @@
    "side": "Over",
    "label": "Φιλοξενούμενος Over 0.5",
    "group": "Γκολ φιλοξενούμενου",
-   "p": 0.6054,
+   "p": 0.6133,
    "est": 1.57,
    "result": null
   },
@@ -57881,8 +58001,8 @@
    "side": "1",
    "label": "1",
    "group": "Τελικό αποτέλεσμα",
-   "p": 0.6885,
-   "est": 1.43,
+   "p": 0.6904,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57891,12 +58011,12 @@
    "date": "2027-01-02T15:00:00Z",
    "home": "Nottingham",
    "away": "Fulham",
-   "key": "AT_OU0.5",
-   "side": "Over",
-   "label": "Φιλοξενούμενος Over 0.5",
-   "group": "Γκολ φιλοξενούμενου",
-   "p": 0.643,
-   "est": 1.49,
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6719,
+   "est": 1.42,
    "result": null
   },
   {
@@ -57909,8 +58029,8 @@
    "side": "Yes",
    "label": "G/G",
    "group": "Γκολ-Γκολ",
-   "p": 0.6366,
-   "est": 1.5,
+   "p": 0.6537,
+   "est": 1.46,
    "result": null
   },
   {
@@ -57951,7 +58071,7 @@
    "side": "X2",
    "label": "X2",
    "group": "Διπλή ευκαιρία",
-   "p": 0.667,
+   "p": 0.6669,
    "est": 1.4,
    "result": null
   },
@@ -57979,7 +58099,7 @@
    "side": "A",
    "label": "2 (+2.5)",
    "group": "Ασιατικό χάντικαπ",
-   "p": 0.6136,
+   "p": 0.6135,
    "est": 1.56,
    "result": null
   },
@@ -57993,7 +58113,7 @@
    "side": "1X",
    "label": "1X",
    "group": "Διπλή ευκαιρία",
-   "p": 0.6671,
+   "p": 0.6672,
    "est": 1.41,
    "result": null
   },
@@ -58007,7 +58127,7 @@
    "side": "Under",
    "label": "Under 4.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6499,
+   "p": 0.6498,
    "est": 1.47,
    "result": null
   },
@@ -58021,7 +58141,7 @@
    "side": "Under",
    "label": "Under 3.5",
    "group": "Γκολ Over/Under",
-   "p": 0.6696,
+   "p": 0.6697,
    "est": 1.43,
    "result": null
   },
@@ -58035,8 +58155,106 @@
    "side": "Over",
    "label": "Over 217.5",
    "group": "Σύνολο πόντων",
-   "p": 0.6377,
+   "p": 0.6376,
    "est": 1.5,
+   "result": null
+  },
+  {
+   "match_id": 560728,
+   "comp": "PL",
+   "date": "2027-01-03T14:00:00Z",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "key": "OU3.5",
+   "side": "Under",
+   "label": "Under 3.5",
+   "group": "Γκολ Over/Under",
+   "p": 0.6517,
+   "est": 1.47,
+   "result": null
+  },
+  {
+   "match_id": 560731,
+   "comp": "PL",
+   "date": "2027-01-03T16:30:00Z",
+   "home": "Man City",
+   "away": "Tottenham",
+   "key": "AT_OU0.5",
+   "side": "Over",
+   "label": "Φιλοξενούμενος Over 0.5",
+   "group": "Γκολ φιλοξενούμενου",
+   "p": 0.6284,
+   "est": 1.52,
+   "result": null
+  },
+  {
+   "match_id": "PPL-9d9180226dc7290c9f2031a598678ed0",
+   "comp": "PPL",
+   "date": "2026-12-30T20:15:00Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "key": "HT_OU0.5",
+   "side": "Over",
+   "label": "Γηπεδούχος Over 0.5",
+   "group": "Γκολ γηπεδούχου",
+   "p": 0.6769,
+   "est": 1.41,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910188",
+   "comp": "NBA",
+   "date": "2026-12-26T20:30Z",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "key": "ML",
+   "side": "H",
+   "label": "1",
+   "group": "Νικητής (με παράταση)",
+   "p": 0.6859,
+   "est": 1.4,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910189",
+   "comp": "NBA",
+   "date": "2026-12-26T22:00Z",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "key": "OU224.5",
+   "side": "Over",
+   "label": "Over 224.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.6272,
+   "est": 1.53,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910190",
+   "comp": "NBA",
+   "date": "2026-12-26T23:00Z",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "key": "OU221.5",
+   "side": "Over",
+   "label": "Over 221.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.6275,
+   "est": 1.53,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910191",
+   "comp": "NBA",
+   "date": "2026-12-27T00:00Z",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "key": "OU213.5",
+   "side": "Over",
+   "label": "Over 213.5",
+   "group": "Σύνολο πόντων",
+   "p": 0.6331,
+   "est": 1.51,
    "result": null
   }
  ],
@@ -223628,6 +223846,351 @@
    "kind": "top",
    "p_avg": null,
    "fair": 1.59,
+   "result": null
+  },
+  {
+   "match_id": 560707,
+   "comp": "PL",
+   "date": "2026-12-26T20:00:00Z",
+   "home": "Newcastle",
+   "away": "Man City",
+   "key": "S:sv:H:3.5",
+   "side": "Under",
+   "label": "Newcastle: αποκρούσεις Under 3.5",
+   "p": 0.6358,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": 560717,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "home": "Man United",
+   "away": "Sunderland",
+   "key": "H1:OU1.5",
+   "side": "Under",
+   "label": "Α' ημίχρονο Under 1.5",
+   "p": 0.6364,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": 560728,
+   "comp": "PL",
+   "date": "2027-01-03T14:00:00Z",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "key": "S:sv:A:4.5",
+   "side": "Under",
+   "label": "Newcastle: αποκρούσεις Under 4.5",
+   "p": 0.6377,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": 560728,
+   "comp": "PL",
+   "date": "2027-01-03T14:00:00Z",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "key": "S:ca:A:2.5",
+   "side": "Over",
+   "label": "Newcastle: Κάρτες Over 2.5",
+   "p": 0.7163,
+   "kind": "edge",
+   "p_avg": 0.449,
+   "fair": 1.4,
+   "result": null
+  },
+  {
+   "match_id": 560728,
+   "comp": "PL",
+   "date": "2027-01-03T14:00:00Z",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "key": "S:ca:T:4.5",
+   "side": "Over",
+   "label": "Κάρτες Over 4.5",
+   "p": 0.6933,
+   "kind": "edge",
+   "p_avg": 0.4397,
+   "fair": 1.44,
+   "result": null
+  },
+  {
+   "match_id": 560728,
+   "comp": "PL",
+   "date": "2027-01-03T14:00:00Z",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "key": "S:fo:A:12.5",
+   "side": "Over",
+   "label": "Newcastle: Φάουλ Over 12.5",
+   "p": 0.6531,
+   "kind": "edge",
+   "p_avg": 0.4027,
+   "fair": 1.53,
+   "result": null
+  },
+  {
+   "match_id": 560731,
+   "comp": "PL",
+   "date": "2027-01-03T16:30:00Z",
+   "home": "Man City",
+   "away": "Tottenham",
+   "key": "S:fo:T:24.5",
+   "side": "Over",
+   "label": "Φάουλ Over 24.5",
+   "p": 0.6301,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.59,
+   "result": null
+  },
+  {
+   "match_id": 560731,
+   "comp": "PL",
+   "date": "2027-01-03T16:30:00Z",
+   "home": "Man City",
+   "away": "Tottenham",
+   "key": "S:fo:A:12.5",
+   "side": "Over",
+   "label": "Tottenham: Φάουλ Over 12.5",
+   "p": 0.722,
+   "kind": "edge",
+   "p_avg": 0.4027,
+   "fair": 1.39,
+   "result": null
+  },
+  {
+   "match_id": 560731,
+   "comp": "PL",
+   "date": "2027-01-03T16:30:00Z",
+   "home": "Man City",
+   "away": "Tottenham",
+   "key": "S:fo:T:23.5",
+   "side": "Over",
+   "label": "Φάουλ Over 23.5",
+   "p": 0.6995,
+   "kind": "edge",
+   "p_avg": 0.4562,
+   "fair": 1.43,
+   "result": null
+  },
+  {
+   "match_id": 560731,
+   "comp": "PL",
+   "date": "2027-01-03T16:30:00Z",
+   "home": "Man City",
+   "away": "Tottenham",
+   "key": "S:sh:A:11.5",
+   "side": "Under",
+   "label": "Tottenham: Σουτ Under 11.5",
+   "p": 0.6737,
+   "kind": "edge",
+   "p_avg": 0.4785,
+   "fair": 1.48,
+   "result": null
+  },
+  {
+   "match_id": "PPL-054964c59ca26de663dc123ca3d6f0c5",
+   "comp": "PPL",
+   "date": "2026-12-27T15:30:00Z",
+   "home": "Santa Clara",
+   "away": "CF Estrela",
+   "key": "S:fo:T:30.5",
+   "side": "Under",
+   "label": "Φάουλ Under 30.5",
+   "p": 0.6383,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": "PPL-9d9180226dc7290c9f2031a598678ed0",
+   "comp": "PPL",
+   "date": "2026-12-30T20:15:00Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "key": "S:sh:H:14.5",
+   "side": "Under",
+   "label": "Estoril: σουτ Under 14.5",
+   "p": 0.6312,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.58,
+   "result": null
+  },
+  {
+   "match_id": "PPL-9d9180226dc7290c9f2031a598678ed0",
+   "comp": "PPL",
+   "date": "2026-12-30T20:15:00Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "key": "S:fo:A:12.5",
+   "side": "Over",
+   "label": "Alverca: Φάουλ Over 12.5",
+   "p": 0.7323,
+   "kind": "edge",
+   "p_avg": 0.5877,
+   "fair": 1.37,
+   "result": null
+  },
+  {
+   "match_id": "PPL-9d9180226dc7290c9f2031a598678ed0",
+   "comp": "PPL",
+   "date": "2026-12-30T20:15:00Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "key": "S:sh:A:10.5",
+   "side": "Over",
+   "label": "Alverca: Σουτ Over 10.5",
+   "p": 0.6839,
+   "kind": "edge",
+   "p_avg": 0.5726,
+   "fair": 1.46,
+   "result": null
+  },
+  {
+   "match_id": "PPL-9d9180226dc7290c9f2031a598678ed0",
+   "comp": "PPL",
+   "date": "2026-12-30T20:15:00Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "key": "S:ca:A:2.5",
+   "side": "Under",
+   "label": "Alverca: Κάρτες Under 2.5",
+   "p": 0.6405,
+   "kind": "edge",
+   "p_avg": 0.5305,
+   "fair": 1.56,
+   "result": null
+  },
+  {
+   "match_id": "SCO-e7ff75466d68b3ed4cf5991364aaf453",
+   "comp": "SCO",
+   "date": "2026-12-30T19:45:00Z",
+   "home": "Kilmarnock",
+   "away": "Falkirk F.C.",
+   "key": "S:sh:H:17.5",
+   "side": "Under",
+   "label": "Kilmarnock: σουτ Under 17.5",
+   "p": 0.6389,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": "L2-6d0433730adc381acea2b710a2a813d1",
+   "comp": "L2",
+   "date": "2026-12-26T15:00:00Z",
+   "home": "Chesterfield FC",
+   "away": "Northampton Town",
+   "key": "H1:OU0.5",
+   "side": "Over",
+   "label": "Α' ημίχρονο Over 0.5",
+   "p": 0.6383,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.57,
+   "result": null
+  },
+  {
+   "match_id": "EC-190",
+   "comp": "EC",
+   "date": "2026-12-29T18:30:00.000Z",
+   "home": "PAOK",
+   "away": "Bahcesehir",
+   "key": "S:blk:T:5.5",
+   "side": "Under",
+   "label": "Σύνολο: κοψίματα Under 5.5",
+   "p": 0.6698,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.49,
+   "result": null
+  },
+  {
+   "match_id": "EC-182",
+   "comp": "EC",
+   "date": "2026-12-29T19:30:00.000Z",
+   "home": "Maxima Roma",
+   "away": "Siauliai ",
+   "key": "S:blk:T:4.5",
+   "side": "Under",
+   "label": "Σύνολο: κοψίματα Under 4.5",
+   "p": 0.7451,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.34,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910188",
+   "comp": "NBA",
+   "date": "2026-12-26T20:30Z",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "key": "S:blk:T:6.5",
+   "side": "Over",
+   "label": "Σύνολο: κοψίματα Over 6.5",
+   "p": 0.6643,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.51,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910189",
+   "comp": "NBA",
+   "date": "2026-12-26T22:00Z",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "key": "S:blk:T:7.5",
+   "side": "Over",
+   "label": "Σύνολο: κοψίματα Over 7.5",
+   "p": 0.6496,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.54,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910190",
+   "comp": "NBA",
+   "date": "2026-12-26T23:00Z",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "key": "S:stl:T:19.5",
+   "side": "Under",
+   "label": "Σύνολο: κλεψίματα Under 19.5",
+   "p": 0.6243,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.6,
+   "result": null
+  },
+  {
+   "match_id": "NBA-401910191",
+   "comp": "NBA",
+   "date": "2026-12-27T00:00Z",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "key": "S:blk:T:10.5",
+   "side": "Under",
+   "label": "Σύνολο: κοψίματα Under 10.5",
+   "p": 0.6764,
+   "kind": "top",
+   "p_avg": null,
+   "fair": 1.48,
    "result": null
   }
  ],
